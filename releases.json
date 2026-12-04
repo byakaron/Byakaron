@@ -1,5 +1,80 @@
 [
   {
+    "tag_name": "v27.0.0-alpha.11",
+    "draft": false,
+    "prerelease": true,
+    "published_at": "2026-12-04T11:36:38Z",
+    "html_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/tag/v27.0.0-alpha.11",
+    "assets": [
+      {
+        "name": "Byakaron-Setup.exe",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0-alpha.11/Byakaron-Setup.exe",
+        "digest": "sha256:f8ca90aad1096386d1f51b941a8b09260b26e65d5cd5782e8419db7399cec25a",
+        "size": 204797170
+      },
+      {
+        "name": "Byakaron.aab",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0-alpha.11/Byakaron.aab",
+        "digest": "sha256:b5298bf40dc505bf57f7be69071cfc282bd540c68104bb30cfe63b2a476fd301",
+        "size": 149846174
+      },
+      {
+        "name": "Byakaron.apk",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0-alpha.11/Byakaron.apk",
+        "digest": "sha256:26cad0b3f6cb752adfe83d23e16916e21afd051cec2c05660fde9af48fe3bd0d",
+        "size": 145620717
+      },
+      {
+        "name": "Byakaron.dmg",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0-alpha.11/Byakaron.dmg",
+        "digest": "sha256:24959510076100b548a6f517c9b04b6c4134d5b60fb3590fb6afd8fe9525be12",
+        "size": 583786696
+      },
+      {
+        "name": "byakaron_aarch64.pkg.tar.zst",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0-alpha.11/byakaron_aarch64.pkg.tar.zst",
+        "digest": "sha256:7f58e1eb3d7dd164faf15b8c62f01976850f8f0eeaf043a6375f8f127078f91b",
+        "size": 98545224
+      },
+      {
+        "name": "byakaron_aarch64.rpm",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0-alpha.11/byakaron_aarch64.rpm",
+        "digest": "sha256:eb23dbd345bf633b9bd34609c1fef9656d26cb1aba8208ed270af721d434cd95",
+        "size": 89760538
+      },
+      {
+        "name": "byakaron_amd64.deb",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0-alpha.11/byakaron_amd64.deb",
+        "digest": "sha256:ad163873ef8fce153b32df4e5633c64c0b04f13006c527bbab027c1996659592",
+        "size": 91526664
+      },
+      {
+        "name": "byakaron_arm64.deb",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0-alpha.11/byakaron_arm64.deb",
+        "digest": "sha256:ee320ba5a69c05a5af5451be283020ce738ac7e4d35e631a201f2a3663d687bf",
+        "size": 98567460
+      },
+      {
+        "name": "byakaron_x86_64.pkg.tar.zst",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0-alpha.11/byakaron_x86_64.pkg.tar.zst",
+        "digest": "sha256:d509c6caef0a8ea95db9380191a28cb0e4f7012c30d82c478fe3bdf360d625e1",
+        "size": 91450067
+      },
+      {
+        "name": "byakaron_x86_64.rpm",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0-alpha.11/byakaron_x86_64.rpm",
+        "digest": "sha256:4385fd51f76d46dc8e4528b7665f02a4abdf1cf424ea547a64cd8be39473d9cd",
+        "size": 83690186
+      },
+      {
+        "name": "SHA256SUMS",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0-alpha.11/SHA256SUMS",
+        "digest": "sha256:a35200a8c8b043ea2b82762ed6461ea8b39ad229af83e84c619d3b576cacea78",
+        "size": 854
+      }
+    ]
+  },
+  {
     "tag_name": "v27.0.0-alpha.10",
     "draft": false,
     "prerelease": true,
