@@ -2,7 +2,7 @@
   {
     "tag_name": "v27.0.0-alpha.11",
     "draft": false,
-    "prerelease": true,
+    "prerelease": false,
     "published_at": "2026-12-04T11:36:38Z",
     "html_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/tag/v27.0.0-alpha.11",
     "assets": [
@@ -70,6 +70,81 @@
         "name": "SHA256SUMS",
         "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0-alpha.11/SHA256SUMS",
         "digest": "sha256:a35200a8c8b043ea2b82762ed6461ea8b39ad229af83e84c619d3b576cacea78",
+        "size": 854
+      }
+    ]
+  },
+  {
+    "tag_name": "v27.0.0",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-12-05T17:15:30Z",
+    "html_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/tag/v27.0.0",
+    "assets": [
+      {
+        "name": "Byakaron-Setup.exe",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0/Byakaron-Setup.exe",
+        "digest": "sha256:d162c341491cdae5801d6e9bc56fe290820f7e9f0214f73b684febd150602e49",
+        "size": 204826038
+      },
+      {
+        "name": "Byakaron.aab",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0/Byakaron.aab",
+        "digest": "sha256:7ae74e5c657bdbc16b7b2b8811387e8adbd753f4c1ce5f7d690c17d0df230304",
+        "size": 149846251
+      },
+      {
+        "name": "Byakaron.apk",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0/Byakaron.apk",
+        "digest": "sha256:6b58a78445c8c7ae1a1b75a020a4ea4b6de720adcadf6c6cd1c37c21925e00f8",
+        "size": 145620793
+      },
+      {
+        "name": "Byakaron.dmg",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0/Byakaron.dmg",
+        "digest": "sha256:29e5bb435291d62727fa684cf823a1631f5eb7b5175fb5ff6c7e9bc5434e3805",
+        "size": 583851544
+      },
+      {
+        "name": "byakaron_aarch64.pkg.tar.zst",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0/byakaron_aarch64.pkg.tar.zst",
+        "digest": "sha256:f3a0e585677e80183d4035a32f7ff84196055bae0ed341eee8603885a6447c85",
+        "size": 98552159
+      },
+      {
+        "name": "byakaron_aarch64.rpm",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0/byakaron_aarch64.rpm",
+        "digest": "sha256:505ccf9a7ae55f3bf3545a72cf0908323d8e509a9e60ea2123e404e76eb650ae",
+        "size": 89891685
+      },
+      {
+        "name": "byakaron_amd64.deb",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0/byakaron_amd64.deb",
+        "digest": "sha256:5dfd86512871e446b416b5361ec610fb06dfc28c632847aa219ba178099e627f",
+        "size": 91527688
+      },
+      {
+        "name": "byakaron_arm64.deb",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0/byakaron_arm64.deb",
+        "digest": "sha256:4df16931822b8b73e635beede7843d2b8ea1c42a37816b7d12c26f079b8b198e",
+        "size": 98574660
+      },
+      {
+        "name": "byakaron_x86_64.pkg.tar.zst",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0/byakaron_x86_64.pkg.tar.zst",
+        "digest": "sha256:67b0a949e6ed8019567eacfeba43f0d8d780fe0103f8f310b0fdc3962291f0dc",
+        "size": 91450548
+      },
+      {
+        "name": "byakaron_x86_64.rpm",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0/byakaron_x86_64.rpm",
+        "digest": "sha256:b05ab03d8968f6386870ead018e34df6dbc48bd71865747f766b4cbae37bb701",
+        "size": 83690125
+      },
+      {
+        "name": "SHA256SUMS",
+        "browser_download_url": "https://github.com/nuhulabs/Byakaron-Assets/releases/download/v27.0.0/SHA256SUMS",
+        "digest": "sha256:284c368aa496e0f5cdb08e85a525a398b9a2e7189c4d0f4de58b99fbf016d9d3",
         "size": 854
       }
     ]
