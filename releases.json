@@ -1,5 +1,80 @@
 [
   {
+    "tag_name": "v27.0.1",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-12-06T07:40:35Z",
+    "html_url": "https://github.com/byakaron/Byakaron/releases/tag/v27.0.1",
+    "assets": [
+      {
+        "name": "Byakaron-Setup.exe",
+        "browser_download_url": "https://github.com/byakaron/Byakaron/releases/download/v27.0.1/Byakaron-Setup.exe",
+        "digest": "sha256:16ef74faf23e49ecfde902a7c6f2c633754c5d48aa7da80e4ee6b35c8d771fac",
+        "size": 204810363
+      },
+      {
+        "name": "Byakaron.aab",
+        "browser_download_url": "https://github.com/byakaron/Byakaron/releases/download/v27.0.1/Byakaron.aab",
+        "digest": "sha256:04d23222cd83b76d90f1a55c966457285df0405e77e509a0ae97e6589adc252b",
+        "size": 150196246
+      },
+      {
+        "name": "Byakaron.apk",
+        "browser_download_url": "https://github.com/byakaron/Byakaron/releases/download/v27.0.1/Byakaron.apk",
+        "digest": "sha256:61421ac02d1be0d0a1d23287901a99736769d25f4208e410624af8fa901af86a",
+        "size": 145970713
+      },
+      {
+        "name": "Byakaron.dmg",
+        "browser_download_url": "https://github.com/byakaron/Byakaron/releases/download/v27.0.1/Byakaron.dmg",
+        "digest": "sha256:e097edc98fe7db64699a574ecdf041edb40ba740589d7229f5488d92748933bf",
+        "size": 584561416
+      },
+      {
+        "name": "byakaron_aarch64.pkg.tar.zst",
+        "browser_download_url": "https://github.com/byakaron/Byakaron/releases/download/v27.0.1/byakaron_aarch64.pkg.tar.zst",
+        "digest": "sha256:9b0b578837b8d50fbeff736cf4af483c367043ad1165bbbdec57987b479c877a",
+        "size": 98554276
+      },
+      {
+        "name": "byakaron_aarch64.rpm",
+        "browser_download_url": "https://github.com/byakaron/Byakaron/releases/download/v27.0.1/byakaron_aarch64.rpm",
+        "digest": "sha256:c2ec62705addbdcf3b9f61ae2b6271e0768113144a5446a578cbf54ec0375e4b",
+        "size": 89864133
+      },
+      {
+        "name": "byakaron_amd64.deb",
+        "browser_download_url": "https://github.com/byakaron/Byakaron/releases/download/v27.0.1/byakaron_amd64.deb",
+        "digest": "sha256:5411647b71a8c0ec92cbb58a3632b7eb987992763c049e5df9110f23631e11d7",
+        "size": 91436560
+      },
+      {
+        "name": "byakaron_arm64.deb",
+        "browser_download_url": "https://github.com/byakaron/Byakaron/releases/download/v27.0.1/byakaron_arm64.deb",
+        "digest": "sha256:3b40b8ca6a3148b2d560560cbe164ef18221a28611dc162a6cde873164382d46",
+        "size": 98544878
+      },
+      {
+        "name": "byakaron_x86_64.pkg.tar.zst",
+        "browser_download_url": "https://github.com/byakaron/Byakaron/releases/download/v27.0.1/byakaron_x86_64.pkg.tar.zst",
+        "digest": "sha256:0b8d28a3b43c588fdeb9db0bc01b72847d7f403acebd7014095fad64b6c0b571",
+        "size": 91498415
+      },
+      {
+        "name": "byakaron_x86_64.rpm",
+        "browser_download_url": "https://github.com/byakaron/Byakaron/releases/download/v27.0.1/byakaron_x86_64.rpm",
+        "digest": "sha256:c4783ac2340d26fb4a52f1a39d37e38392702b44e340bb140820ff2b0d3dd1fb",
+        "size": 83727725
+      },
+      {
+        "name": "SHA256SUMS",
+        "browser_download_url": "https://github.com/byakaron/Byakaron/releases/download/v27.0.1/SHA256SUMS",
+        "digest": "sha256:f4e1a369712c9cf8ced18021c915357ac64c4964881c825290d2d6763c62ba1d",
+        "size": 854
+      }
+    ]
+  },
+  {
     "tag_name": "v27.0.0",
     "draft": false,
     "prerelease": false,
